@@ -6,7 +6,17 @@
   <atom:link href="https://suchetanabauri.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Writing on AI enablement, communication and design by Suchetana Bauri.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0530</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0530</lastBuildDate>
+  <item>
+    <title>Fifty ways to sound human before lunch</title>
+    <link>https://suchetanabauri.com/blog/fifty-ways-to-sound-human/</link>
+    <guid isPermaLink="true">https://suchetanabauri.com/blog/fifty-ways-to-sound-human/</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0530</pubDate>
+    <dc:creator>Suchetana Bauri</dc:creator>
+    <category>AI-first Marketing</category>
+    <description>The tool can write fifty campaign lines in the time it takes to find a clean mug. Almost nobody has asked what the lines are for.</description>
+    <enclosure url="https://suchetanabauri.com/assets/img/blog-fifty-ways.webp" type="image/webp" length="0"/>
+  </item>
   <item>
     <title>The computer says no. Then what?</title>
     <link>https://suchetanabauri.com/blog/computer-says-no/</link>

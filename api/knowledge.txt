@@ -161,6 +161,10 @@ Summary: Two very different crises show why organisations need more than a state
 URL: https://suchetanabauri.com/blog/digital-marketing-to-ai-first/
 Summary: What I learned from AI marketing pioneers, and why the real improvement came from redesigning the work, not collecting more tools.
 
+## Fifty ways to sound human before lunch
+URL: https://suchetanabauri.com/blog/fifty-ways-to-sound-human/
+Summary: The tool can write fifty campaign lines in the time it takes to find a clean mug. Almost nobody has asked what the lines are for.
+
 ## Human in the loop is not an approval policy
 URL: https://suchetanabauri.com/blog/human-in-the-loop-approval-policy/
 Summary: An approval button records a decision; it does not prove anyone understood it. How to decide which agent actions need judgement, what reviewers must check, and whether the check works.
