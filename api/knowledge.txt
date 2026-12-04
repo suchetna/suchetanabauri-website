@@ -181,6 +181,10 @@ Summary: Multi-agent AI fails less from weak models than from weak organisation.
 URL: https://suchetanabauri.com/blog/openpencil-review/
 Summary: I tested OpenPencil on my own design file. An AI agent cleared the contrast findings in seconds, and left the design-system decision behind them on my desk.
 
+## Everyone can now make a perfect picture. That’s the problem.
+URL: https://suchetanabauri.com/blog/perfect-picture-problem/
+Summary: Prada hired a room full of people with pencils. Your brand should take the hint, whether or not it’s selling handbags.
+
 ## In an AI-saturated market, proof is part of the brand
 URL: https://suchetanabauri.com/blog/proof-is-part-of-the-brand/
 Summary: Why proof now belongs inside the brand: what changed in 2026, four examples, a claims-and-proof register, and what to test in 2027.
