@@ -6,7 +6,17 @@
   <atom:link href="https://suchetanabauri.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Writing on AI enablement, communication and design by Suchetana Bauri.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0530</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0530</lastBuildDate>
+  <item>
+    <title>Who pays for a cheap concept?</title>
+    <link>https://suchetanabauri.com/blog/who-pays-for-a-cheap-concept/</link>
+    <guid isPermaLink="true">https://suchetanabauri.com/blog/who-pays-for-a-cheap-concept/</guid>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0530</pubDate>
+    <dc:creator>Suchetana Bauri</dc:creator>
+    <category>Branding</category>
+    <description>AI made design concepts cheap, but contests, spec work and fast-fashion supply chains got there first. Who pays for exploration, and who collects the reward.</description>
+    <enclosure url="https://suchetanabauri.com/assets/img/blog-cheap-concept.webp" type="image/webp" length="0"/>
+  </item>
   <item>
     <title>Everyone can now make a perfect picture. That’s the problem.</title>
     <link>https://suchetanabauri.com/blog/perfect-picture-problem/</link>
