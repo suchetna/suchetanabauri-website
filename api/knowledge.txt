@@ -197,6 +197,10 @@ Summary: A rebrand should close the distance between what a business has become 
 URL: https://suchetanabauri.com/blog/redesigning-marketing-work-with-ai/
 Summary: How moving from prompts to context, bounded agents and connected workflows changed my digital marketing practice, and why editorial judgement matters more, not less.
 
+## The resolution problem: why AI communication will get specific in 2027
+URL: https://suchetanabauri.com/blog/resolution-problem/
+Summary: Most people have been told a great deal about AI at work and shown very little of what it means for their own job. The 2026 evidence suggests the remedy is not louder messaging but more precise messaging.
+
 ## I was talking to myself, and I wasn’t alone
 URL: https://suchetanabauri.com/blog/talking-to-myself/
 Summary: A word said aloud in an empty lift, and what the research on inner speech says: Vygotsky, Hurlburt’s beeper studies, and people who report no inner voice at all.
