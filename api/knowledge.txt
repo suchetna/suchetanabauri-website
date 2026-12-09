@@ -109,6 +109,10 @@ Organisation Microsoft (via partner) What I made Town hall toolkits and template
 
 # Articles (blog)
 
+## The ad that promised not to be an ad: the systems behind AI-first marketing
+URL: https://suchetanabauri.com/blog/ad-that-promised-not-to-be-an-ad/
+Summary: In 2026 the companies that sell AI marketed AI themselves, using film cameras, cricket sponsorships, free phone plans and a surprising amount of checking. Look closely and you find five systems, not a tool. Only some of them can show their working.
+
 ## The AI adoption dashboard is green. Is the work any better?
 URL: https://suchetanabauri.com/blog/ai-adoption-dashboard-green/
 Summary: Usage figures show people are using AI. Before the 2027 investment round, ask which workflows deliver better results once checking, correction and human effort are counted.
