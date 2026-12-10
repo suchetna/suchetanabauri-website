@@ -177,6 +177,10 @@ Summary: What I learned from AI marketing pioneers, and why the real improvement
 URL: https://suchetanabauri.com/blog/fifty-ways-to-sound-human/
 Summary: The tool can write fifty campaign lines in the time it takes to find a clean mug. Almost nobody has asked what the lines are for.
 
+## Finished-looking is not finished
+URL: https://suchetanabauri.com/blog/finished-looking-is-not-finished/
+Summary: AI has made design work look done long before anyone has decided whether it is right. The cost has not gone away. It has moved to whoever has to say yes.
+
 ## Human in the loop is not an approval policy
 URL: https://suchetanabauri.com/blog/human-in-the-loop-approval-policy/
 Summary: An approval button records a decision; it does not prove anyone understood it. How to decide which agent actions need judgement, what reviewers must check, and whether the check works.
