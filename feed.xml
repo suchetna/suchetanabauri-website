@@ -6,7 +6,17 @@
   <atom:link href="https://suchetanabauri.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Writing on AI enablement, communication and design by Suchetana Bauri.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0530</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0530</lastBuildDate>
+  <item>
+    <title>Who judges the judges? The best thought leadership of 2026</title>
+    <link>https://suchetanabauri.com/blog/who-judges-the-judges/</link>
+    <guid isPermaLink="true">https://suchetanabauri.com/blog/who-judges-the-judges/</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +0530</pubDate>
+    <dc:creator>Suchetana Bauri</dc:creator>
+    <category>Thought Leadership</category>
+    <description>The firms rated best at telling us about AI spent 2026 being caught out by their own footnotes. Who ranks thought leadership, and who checks the rankers?</description>
+    <enclosure url="https://suchetanabauri.com/assets/img/blog-who-judges.webp" type="image/webp" length="0"/>
+  </item>
   <item>
     <title>Everyone wants the label, nobody likes the label</title>
     <link>https://suchetanabauri.com/blog/everyone-wants-the-label/</link>

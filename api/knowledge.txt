@@ -237,6 +237,10 @@ Summary: What translating research at ISB, specialist knowledge at ELMS and inte
 URL: https://suchetanabauri.com/blog/website-second-audience/
 Summary: AI assistants now read and act on websites for customers. How to design for that second audience without losing the first: clear terms, stopping points and an audit you can run.
 
+## Who judges the judges? The best thought leadership of 2026
+URL: https://suchetanabauri.com/blog/who-judges-the-judges/
+Summary: The firms rated best at telling us about AI spent 2026 being caught out by their own footnotes. Who ranks thought leadership, and who checks the rankers?
+
 ## Who pays for a cheap concept?
 URL: https://suchetanabauri.com/blog/who-pays-for-a-cheap-concept/
 Summary: AI made design concepts cheap, but contests, spec work and fast-fashion supply chains got there first. Who pays for exploration, and who collects the reward.
