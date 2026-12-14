@@ -233,6 +233,10 @@ Summary: A word said aloud in an empty lift, and what the research on inner spee
 URL: https://suchetanabauri.com/blog/telegram-before-the-signature/
 Summary: Why reliable decisions with AI agents depend on how organisations record what they know
 
+## The disclosure problem
+URL: https://suchetanabauri.com/blog/the-disclosure-problem/
+Summary: Accenture fired its Americas CEO over an undisclosed relationship; Nvidia reinstated Jensen Huang. What the two cases show about who controls what the public is told.
+
 ## Thought leadership is not a writing problem
 URL: https://suchetanabauri.com/blog/thought-leadership-not-a-writing-problem/
 Summary: What translating research at ISB, specialist knowledge at ELMS and internal communication at Microsoft (via partner) taught me about turning expertise into something people can use.
