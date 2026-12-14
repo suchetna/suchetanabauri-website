@@ -125,6 +125,10 @@ Summary: In 2026, enterprises are moving beyond AI that answers questions toward
 URL: https://suchetanabauri.com/blog/ai-campaign-won-the-click/
 Summary: AI-generated ads can win the click and still lose the customer. What the 2026 evidence says about attention, disclosure and trust in synthetic advertising.
 
+## Congratulations, you now have a badge
+URL: https://suchetanabauri.com/blog/ai-champions-badge/
+Summary: AI champions help everyone else cope with AI. Who is helping them, and what are they being paid in? On protected time, recognition and the cost of goodwill.
+
 ## AI literacy is now a duty, not a course
 URL: https://suchetanabauri.com/blog/ai-literacy-duty-not-a-course/
 Summary: The EU still requires AI literacy but no longer mandates a level, so employers must show what they did, not hold a certificate.
