@@ -137,6 +137,10 @@ Summary: The EU still requires AI literacy but no longer mandates a level, so em
 URL: https://suchetanabauri.com/blog/ai-prototype-who-keeps-it-working/
 Summary: Small businesses can now build their own software with AI. Before depending on it, decide who owns it, what happens when it fails and whether it saves more work than it creates.
 
+## She stopped printing two years ago. The machine still has her down as a printer
+URL: https://suchetanabauri.com/blog/ai-still-thinks-she-is-a-printer/
+Summary: AI assistants describe small businesses from old listings and stale registers. What owners can fix, what they can’t, and how to check what AI says about you.
+
 ## Your AI strategy is quietly rewriting the rules of work
 URL: https://suchetanabauri.com/blog/ai-strategy-rules-of-work/
 Summary: When AI enters performance reviews, hiring decisions and everyday expectations, a leadership message becomes something more consequential. Before 2027, organisations need to explain the bargain they are asking employees to accept.
