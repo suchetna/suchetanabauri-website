@@ -161,6 +161,10 @@ Summary: When the people who know the work can also build the tools, what change
 URL: https://suchetanabauri.com/blog/brand-strategy-2027/
 Summary: AI can help a brand produce, personalise and appear everywhere. The harder task is remaining worth choosing. What the 2026 evidence suggests brands should prepare for next year.
 
+## Your brand has entered the WhatsApp chat
+URL: https://suchetanabauri.com/blog/brand-voice-whatsapp-chat/
+Summary: How boutiques and small businesses can sound like themselves in WhatsApp chats about price, delivery and returns, and what to watch when Meta’s AI offers to reply for them.
+
 ## The computer says no. Then what?
 URL: https://suchetanabauri.com/blog/computer-says-no/
 Summary: A security control can stop an unsafe action. Only a clear next step gets the work done safely.
