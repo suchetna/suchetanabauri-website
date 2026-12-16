@@ -16,6 +16,7 @@ Contact: hello@suchetanabauri.com or the contact form at https://suchetanabauri.
 - [Design](https://suchetanabauri.com/services/design/): Websites, apps, decks, layouts, and visuals that make complex ideas easy to follow: UX, UI, presentation, editorial, information design and design systems.
 - [Digital Marketing](https://suchetanabauri.com/services/digital-marketing/): Content and campaigns that build an audience: digital marketing strategy, content, SEO, social media, campaigns, email and measurement.
 - [Thought Leadership](https://suchetanabauri.com/services/thought-leadership/): Turning leaders’ expertise into articles and posts people want to read: editorial strategy, interviews, ghostwriting, opinion pieces, LinkedIn posts and newsletters.
+- [Pricing](https://suchetanabauri.com/pricing/): Starting prices in INR and USD for websites, marketing plans and audits, AI enablement sprints, agentic AI builds and monthly support. Every project gets a written scope and fixed quote first.
 
 ## Writing
 - [Your team works across languages. Has your AI rollout kept up?](https://suchetanabauri.com/blog/ai-rollout-across-languages/): AI rollouts are trained in English, but employees ask in Hindi, Tamil and mixtures of both. How to test, own and fix an assistant across the languages people actually use at work.
