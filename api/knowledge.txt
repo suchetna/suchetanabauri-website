@@ -137,6 +137,10 @@ Summary: The EU still requires AI literacy but no longer mandates a level, so em
 URL: https://suchetanabauri.com/blog/ai-prototype-who-keeps-it-working/
 Summary: Small businesses can now build their own software with AI. Before depending on it, decide who owns it, what happens when it fails and whether it saves more work than it creates.
 
+## Your team works across languages. Has your AI rollout kept up?
+URL: https://suchetanabauri.com/blog/ai-rollout-across-languages/
+Summary: AI rollouts are trained in English, but employees ask in Hindi, Tamil and mixtures of both. How to test, own and fix an assistant across the languages people actually use at work.
+
 ## She stopped printing two years ago. The machine still has her down as a printer
 URL: https://suchetanabauri.com/blog/ai-still-thinks-she-is-a-printer/
 Summary: AI assistants describe small businesses from old listings and stale registers. What owners can fix, what they can’t, and how to check what AI says about you.
