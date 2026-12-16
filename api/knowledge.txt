@@ -205,6 +205,10 @@ Summary: AI has made design work look done long before anyone has decided whethe
 URL: https://suchetanabauri.com/blog/human-in-the-loop-approval-policy/
 Summary: An approval button records a decision; it does not prove anyone understood it. How to decide which agent actions need judgement, what reviewers must check, and whether the check works.
 
+## Your Instagram is the shop window. Where does the customer go next?
+URL: https://suchetanabauri.com/blog/instagram-shop-window/
+Summary: “Comment LINK and I’ll DM you” is a secret knock for a door that should not be secret. What a small maker’s website is for when Instagram is the shop window.
+
 ## The interface owes you an explanation
 URL: https://suchetanabauri.com/blog/interface-owes-you-an-explanation/
 Summary: The foundational UI/UX thinkers who shape how I approach design, communication and AI: Norman, Nielsen, Shneiderman, Krug, Garrett, Rosenfeld and Morville.
