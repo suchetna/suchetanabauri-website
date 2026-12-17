@@ -6,7 +6,17 @@
   <atom:link href="https://suchetanabauri.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Writing on AI enablement, communication and design by Suchetana Bauri.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0530</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0530</lastBuildDate>
+  <item>
+    <title>Net reduction: 158</title>
+    <link>https://suchetanabauri.com/blog/net-reduction-158/</link>
+    <guid isPermaLink="true">https://suchetanabauri.com/blog/net-reduction-158/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0530</pubDate>
+    <dc:creator>Suchetana Bauri</dc:creator>
+    <category>Communications</category>
+    <description>In 1968 a minister answered computer fears with a number. In 1983 bank unions turned them into a settlement. In 2026, employers answer AI anxiety with a survey. What the old settlements knew.</description>
+    <enclosure url="https://suchetanabauri.com/assets/img/blog-net-reduction.webp" type="image/webp" length="0"/>
+  </item>
   <item>
     <title>Your team works across languages. Has your AI rollout kept up?</title>
     <link>https://suchetanabauri.com/blog/ai-rollout-across-languages/</link>

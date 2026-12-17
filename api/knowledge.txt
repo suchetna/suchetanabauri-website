@@ -221,6 +221,10 @@ Summary: The foundational UI/UX thinkers who shape how I approach design, commun
 URL: https://suchetanabauri.com/blog/most-clicked-button/
 Summary: Multi-agent AI fails less from weak models than from weak organisation. A sceptical, affectionate look at approval buttons, org charts and the human bottleneck, and what to redesign in 2027.
 
+## Net reduction: 158
+URL: https://suchetanabauri.com/blog/net-reduction-158/
+Summary: In 1968 a minister answered computer fears with a number. In 1983 bank unions turned them into a settlement. In 2026, employers answer AI anxiety with a survey. What the old settlements knew.
+
 ## OpenPencil review: not another screen generator
 URL: https://suchetanabauri.com/blog/openpencil-review/
 Summary: I tested OpenPencil on my own design file. An AI agent cleared the contrast findings in seconds, and left the design-system decision behind them on my desk.
