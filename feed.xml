@@ -6,7 +6,17 @@
   <atom:link href="https://suchetanabauri.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Writing on AI enablement, communication and design by Suchetana Bauri.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0530</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0530</lastBuildDate>
+  <item>
+    <title>How to prepare a board slide that explains everything except the decision</title>
+    <link>https://suchetanabauri.com/blog/board-slide-everything-except-the-decision/</link>
+    <guid isPermaLink="true">https://suchetanabauri.com/blog/board-slide-everything-except-the-decision/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0530</pubDate>
+    <dc:creator>Suchetana Bauri</dc:creator>
+    <category>Design</category>
+    <description>A satirical guide to the board slide that hides the ask in “Next steps”, offers one option and lets the calendar decide, and what the slide found in a drawer does instead.</description>
+    <enclosure url="https://suchetanabauri.com/assets/img/blog-board-slide.webp" type="image/webp" length="0"/>
+  </item>
   <item>
     <title>Everyone wants to be a thought leader. Few can say what they changed their mind about</title>
     <link>https://suchetanabauri.com/blog/few-can-say-what-they-changed-their-mind-about/</link>
