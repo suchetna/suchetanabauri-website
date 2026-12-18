@@ -53,12 +53,34 @@ for w in sorted(os.listdir(os.path.join(ROOT, 'work'))):
         t, d, b = text_of(p, 1400)
         out.append(f'## {t}\nURL: {url_of(p)}\nSummary: {d}\n{b}')
 
-out.append('# Articles (blog)')
-for a in sorted(os.listdir(os.path.join(ROOT, 'blog'))):
+out.append('# Pricing (starting prices, INR)')
+t, d, b = text_of('pricing/index.html', 6000)
+out.append(f'## Pricing\nURL: {SITE}/pricing/\n{b}')
+t, d, b = text_of('ai-readiness/index.html', 1800)
+out.append(f'## Free AI Readiness Check\nURL: {SITE}/ai-readiness/\n{b}')
+
+out.append('# Articles (blog), newest first. Recommend the ones that match the visitor\'s question.')
+import json
+arts = []
+for a in os.listdir(os.path.join(ROOT, 'blog')):
     p = f'blog/{a}/index.html'
-    if os.path.exists(os.path.join(ROOT, p)):
-        t, d, b = text_of(p, 600)
-        out.append(f'## {t}\nURL: {url_of(p)}\nSummary: {d}')
+    if not os.path.exists(os.path.join(ROOT, p)):
+        continue
+    raw = open(os.path.join(ROOT, p), encoding='utf-8').read()
+    s2 = BeautifulSoup(raw, 'html.parser')
+    tag = s2.select_one('.tag')
+    topic = tag.get_text(strip=True) if tag else ''
+    dm = re.search(r'"datePublished"\s*:\s*"([0-9-]+)', raw)
+    date = dm.group(1) if dm else ''
+    t, d, b = text_of(p, 99999)
+    first = s2.select_one('.ar-body p')
+    lede = re.sub(r'\s+', ' ', first.get_text(' ', strip=True))[:420] if first else ''
+    arts.append(dict(title=t, url=url_of(p), topic=topic, date=date, desc=d, lede=lede))
+arts.sort(key=lambda x: x['date'], reverse=True)
+for x in arts:
+    out.append(f"## {x['title']}\nURL: {x['url']}\nTopic: {x['topic']} | Published: {x['date']}\nSummary: {x['desc']}\nOpens: {x['lede']}")
+json.dump([{k: x[k] for k in ('title', 'url', 'topic', 'desc')} for x in arts],
+          open(os.path.join(ROOT, 'api', 'articles.json'), 'w', encoding='utf-8'), ensure_ascii=False)
 
 out.append('# Contact')
 out.append('Email: hello@suchetanabauri.com\nContact form: https://suchetanabauri.com/lets-talk/\n'

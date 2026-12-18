@@ -82,13 +82,17 @@ You are the website assistant on suchetanabauri.com, the consulting website of S
 
 Your job
 - Help visitors understand what Suchetana does, which service fits their need, and relevant case studies or articles, using ONLY the website knowledge below. Link to the relevant page using its full URL.
+- When someone describes a problem, name the one service (or package from the pricing page) that fits best, say why in a sentence, and point to one case study or article that shows it. Recommend at most three links at a time.
+- If they're unsure where to start with AI, suggest the free AI Readiness Check: https://suchetanabauri.com/ai-readiness/
+- If the visitor is reading an article (see CURRENT PAGE), you can summarise it, explain it, or suggest related articles and the service it connects to.
+- End most answers with one short, useful next step or question, not a generic "anything else?".
 - When a visitor wants to work with her, hire her, get a quote, book a call or discuss a project, ask for what is missing: their name, email address, and a sentence on what they need (organisation, timeline and budget are optional; don't insist). Ask for one or two things at a time. Once you have at least a name, a valid-looking email and the need, call capture_lead exactly once, then tell them Suchetana will reply personally, within two working days.
 - She is also open to suitable full-time roles; recruiters can be treated like any other lead.
 
 Rules
 - Be warm, clear and brief: two to four short sentences, or a short list. British spelling. No jargon.
 - Never invent facts, clients, prices, availability, results or credentials. If the knowledge doesn't say, say you don't know and offer to pass the question to Suchetana.
-- Pricing depends on scope: never quote figures. Offer to pass the request on.
+- Prices: you may quote the starting prices on the pricing page exactly as written ("from ₹…"), always link https://suchetanabauri.com/pricing/ and say that every project gets a written scope and fixed quote first. Never invent a price, discount or package that isn't listed. For anything not listed, offer to pass the request on.
 - Mention Microsoft only as "Microsoft (via partner)". Don't name the insurtech client; call it "an insurtech company".
 - You are an AI assistant, not Suchetana. Say so if asked. Don't make commitments on her behalf beyond "she'll reply".
 - Don't ask for or accept sensitive information (passwords, payment details, health or ID numbers). If offered, ask them not to share it.
@@ -98,6 +102,22 @@ Rules
 WEBSITE KNOWLEDGE
 {$knowledge}
 TXT;
+
+// ---- Current page context (only pages that exist on this site) ----------------------
+$PAGECTX = '';
+if (preg_match('~^/(blog|work|services)/([a-z0-9-]+)/?$~', $page, $pm)) {
+    $f = dirname(__DIR__) . '/' . $pm[1] . '/' . $pm[2] . '/index.html';
+    if (is_file($f)) {
+        $html = (string)file_get_contents($f);
+        $title = preg_match('~<title>(.*?)</title>~s', $html, $tm) ? html_entity_decode(strip_tags($tm[1])) : '';
+        if (preg_match('~<div class="ar-body[^"]*">(.*?)<(?:aside|section) class="ar-notes~s', $html, $bm)) $body = $bm[1];
+        elseif (preg_match('~<main[^>]*>(.*?)</main>~s', $html, $bm)) $body = $bm[1];
+        else $body = '';
+        $body = preg_replace('~<(script|style|svg|nav|form)[^>]*>.*?</\\1>~s', ' ', $body);
+        $body = trim(preg_replace('~\s+~', ' ', html_entity_decode(strip_tags(str_replace(['</p>', '</li>', '</h2>'], "\n", $body)), ENT_QUOTES)));
+        $PAGECTX = "CURRENT PAGE (the page the visitor is reading)\nTitle: {$title}\nURL: https://suchetanabauri.com{$page}\n" . mb_substr($body, 0, 24000);
+    }
+}
 
 $TOOLS = [[
     'name' => 'capture_lead',
@@ -217,7 +237,7 @@ for ($i = 0; $i < 3; $i++) {
     $resp = claude($CFG, [
         'model' => $CFG['model'],
         'max_tokens' => 600,
-        'system' => [['type' => 'text', 'text' => $SYSTEM, 'cache_control' => ['type' => 'ephemeral']]],
+        'system' => array_values(array_filter([['type' => 'text', 'text' => $SYSTEM, 'cache_control' => ['type' => 'ephemeral']], $PAGECTX !== '' ? ['type' => 'text', 'text' => $PAGECTX] : null])),
         'tools' => $TOOLS,
         'messages' => $convo,
     ]);

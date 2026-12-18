@@ -1,11 +1,17 @@
 /* Website assistant: floating chat that talks to /api/chat.php */
 (function () {
   if (window.__sbChat) return; window.__sbChat = true;
-  var KEY = 'sb-chat-v1', MAX = 1200;
+  var KEY = 'sb-chat-v2', MAX = 1200;
   var GREETING = 'Hi! I’m Suchetana’s website assistant, an AI. I can tell you about her services and work, point you to the right case study or article, or pass your enquiry straight to her. What brings you here?';
   var QGREETING = 'Hi! I can answer quick questions about Suchetana’s services, work and how to get in touch. Pick a topic or type a question.';
   var QCHIPS = ['What services do you offer?', 'How much does it cost?', 'Show me her work', 'How do I get in touch?'];
-  var CHIPS = ['What can Suchetana help with?', 'How does AI enablement work?', 'Show me relevant case studies', 'I’d like to discuss a project'];
+  var CHIPS = ['What can Suchetana help with?', 'How much does it cost?', 'Show me relevant case studies', 'I’d like to discuss a project'];
+  var PATH = location.pathname, ON_ARTICLE = /^\/blog\/[a-z0-9-]+\/?$/.test(PATH), ON_PRICING = /^\/pricing\/?$/.test(PATH), ON_SERVICE = /^\/services\/[a-z0-9-]+\/?$/.test(PATH);
+  if (ON_ARTICLE) { CHIPS = ['Summarise this article', 'What should I read next?', 'How could Suchetana help with this?']; QCHIPS = ['More articles on this topic', 'What services do you offer?', 'How do I get in touch?']; }
+  else if (ON_PRICING) { CHIPS = ['Which package fits me?', 'What’s included in the AI sprint?', 'I’d like a quote']; QCHIPS = ['How much does it cost?', 'Where do I start with AI?', 'How do I get in touch?']; }
+  else if (ON_SERVICE) { CHIPS = ['What does this cost?', 'Show me a case study', 'I’d like to discuss a project']; }
+  var ARTICLES = [];
+  fetch('/api/articles.json').then(function (r) { return r.json(); }).then(function (a) { if (Array.isArray(a)) ARTICLES = a; }).catch(function () {});
 
   function load() { try { return JSON.parse(sessionStorage.getItem(KEY)) || { msgs: [], open: false }; } catch (e) { return { msgs: [], open: false }; } }
   function save() { try { sessionStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
@@ -25,7 +31,8 @@
   var INTENTS = [
     { k: ['hello', 'hi', 'hey', 'good morning', 'good evening', 'namaste'], a: 'Hello! Ask me about Suchetana’s services, her work, or how to get in touch.', c: ['What services do you offer?', 'How do I get in touch?'] },
     { k: ['service', 'services', 'offer', 'help with', 'what do you do', 'what does she do', 'what can', 'expertise', 'specialise', 'specialize'], a: 'Suchetana offers six services:\n' + SERVICES.map(function (x) { return '- **' + x[1] + '**: ' + S + '/services/' + x[0] + '/'; }).join('\n') + '\nAI Enablement is her lead service. Which one are you interested in?', c: ['AI Enablement', 'Communications', 'Design', 'How do I get in touch?'] },
-    { k: ['price', 'pricing', 'cost', 'costs', 'fee', 'fees', 'rate', 'rates', 'charge', 'budget', 'quote', 'how much', 'expensive', 'cheap', 'package'], a: 'Every project is priced on its scope, so there’s no fixed price list. Share a few lines about what you need and Suchetana will reply within two working days with next steps and an estimate: ' + S + '/lets-talk/', c: ['How do I get in touch?', 'What services do you offer?'] },
+    { k: ['price', 'pricing', 'cost', 'costs', 'fee', 'fees', 'rate', 'rates', 'charge', 'budget', 'quote', 'how much', 'expensive', 'cheap', 'package', 'packages', 'plan', 'retainer', 'monthly'], a: 'Starting prices:\n- Personal website: from ₹30,000\n- Business website: from ₹55,000\n- AI team workshop (one day): from ₹40,000\n- AI enablement sprint (two weeks): from ₹1,25,000\n- Agentic AI build: from ₹45,000\n- Marketing plan: from ₹60,000; audit and 90-day strategy: from ₹85,000\n- Monthly support: from ₹12,000/month\nEvery project gets a written scope and a fixed quote before anything starts. Full details: ' + S + '/pricing/', c: ['I’d like a quote', 'Where do I start with AI?'] },
+    { k: ['readiness', 'where do i start', 'where to start', 'start with ai', 'assessment', 'assess', 'ready for ai', 'check'], a: 'A good first step is the free AI Readiness Check: twelve questions, about four minutes, and you get three practical first moves for the next 90 days: ' + S + '/ai-readiness/\nFor a fuller picture, the two-week AI enablement sprint talks to your team as well: ' + S + '/pricing/', c: ['How much does it cost?', 'How do I get in touch?'] },
     { k: ['contact', 'reach', 'email', 'call', 'talk', 'hire', 'work with', 'get in touch', 'enquiry', 'inquiry', 'project', 'book', 'meeting', 'whatsapp', 'phone', 'consultation', 'discuss'], a: CONTACT, c: ['How much does it cost?', 'How long until she replies?'] },
     { k: ['reply', 'respond', 'response', 'how long', 'how soon', 'turnaround', 'urgent', 'quickly'], a: 'Suchetana replies within two working days. If it’s time-sensitive, WhatsApp is the quickest way to reach her: [+91 76750 03859](https://wa.me/917675003859)', c: ['How do I get in touch?'] },
     { k: ['where', 'location', 'based', 'india', 'hyderabad', 'remote', 'remotely', 'time zone', 'timezone', 'abroad', 'international', 'overseas', 'country'], a: 'Suchetana is based in Hyderabad, India, and works remotely with teams across time zones.', c: ['How do I get in touch?', 'What services do you offer?'] },
@@ -37,8 +44,23 @@
   ];
   function norm(t) { return ' ' + t.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9+\- ]/g, ' ').replace(/\s+/g, ' ') + ' '; }
   function has(t, k) { return t.indexOf(' ' + k + ' ') > -1 || (k.length > 4 && t.indexOf(k) > -1); }
+  function articlesFor(t) {
+    var here = null; ARTICLES.forEach(function (a) { if (a.url.indexOf(PATH) > -1 && PATH.length > 6) here = a; });
+    var topicWords = ['ai', 'agentic', 'communications', 'branding', 'design', 'marketing', 'thought leadership', 'enablement'];
+    var picked = [];
+    if (/ (more|similar|related|next|this topic) /.test(t) && here) picked = ARTICLES.filter(function (a) { return a.topic === here.topic && a !== here; });
+    if (!picked.length) {
+      var words = t.trim().split(' ').filter(function (w) { return w.length > 3 && ['about', 'articles', 'article', 'what', 'have', 'does', 'with', 'blog', 'read', 'write', 'written', 'anything', 'something', 'there', 'your', 'have'].indexOf(w) < 0; });
+      if (!words.length) return null;
+      picked = ARTICLES.map(function (a) { var h = norm(a.title + ' ' + a.topic + ' ' + a.desc), n = 0; words.forEach(function (w) { if (h.indexOf(w) > -1) n++; }); return { a: a, n: n }; })
+        .filter(function (x) { return x.n > 0; }).sort(function (x, y) { return y.n - x.n; }).map(function (x) { return x.a; });
+    }
+    if (!picked.length) return null;
+    return { a: (here && picked[0].topic === here.topic ? 'More on ' + here.topic + ':' : 'Articles that may help:') + '\n' + picked.slice(0, 3).map(function (a) { return '- [' + a.title + '](' + a.url + ')'; }).join('\n'), c: ['What services do you offer?', 'How do I get in touch?'] };
+  }
   function quick(text) {
     var t = norm(text);
+    if (/ (article|articles|blog|read|written|write about|this topic|read next|anything on|anything about|something on|something about) /.test(t)) { var ar = articlesFor(t); if (ar) return ar; }
     var best = null, score = 0;
     SERVICES.forEach(function (x) {
       var n = 0; if (has(t, x[1].toLowerCase())) n += 3;
@@ -50,6 +72,7 @@
       if (n > score) { score = n; best = it; }
     });
     if (best && score > 0) return { a: best.a, c: best.c };
+    var ar2 = articlesFor(t); if (ar2) return ar2;
     return { a: 'I can only answer quick questions here, and I don’t have an answer for that one. Suchetana can help directly:\n' + CONTACT.split('\n').slice(1, 3).join('\n'), c: ['What services do you offer?', 'How do I get in touch?'] };
   }
   var MODE = 'quick';

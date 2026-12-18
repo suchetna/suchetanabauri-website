@@ -107,191 +107,293 @@ URL: https://suchetanabauri.com/work/town-hall-toolkits/
 Summary: Case study, Microsoft (via partner): town hall toolkits and templates that gave company-wide communications a clear purpose, structure and focus on employees.
 Organisation Microsoft (via partner) What I made Town hall toolkits and templates Focus Purpose, structure and employee relevance Format Reusable framework for contributors Materials Illustrative recreation; originals confidential Working with Microsoft through a partner, I created town hall toolkits and templates to support clearer company-wide communications. The focus was straightforward: help the people preparing the communication organise what mattered—and help employees understand it. Because bringing everyone together is only useful if the message comes together, too. The challenge: one event, plenty to explain A town hall needs to do more than fit updates into an agenda. It needs a clear thread: what matters, why it matters and what employees should take away. Without that structure, even useful information can become a succession of announcements competing for attention. The communication task was to create a framework for those messages without making every contribution sound like it had come out of the same corporate biscuit cutter. Consistency, yes. Identical sentences, no. What I made Town hall toolkits · Templates for company-wide communications The materials provided a reusable foundation for preparing internal communications, with an emphasis on clarity, structure and employee relevance. The portfolio examples are illustrative recreations. Original materials …
 
-# Articles (blog)
+# Pricing (starting prices, INR)
 
-## The ad that promised not to be an ad: the systems behind AI-first marketing
-URL: https://suchetanabauri.com/blog/ad-that-promised-not-to-be-an-ad/
-Summary: In 2026 the companies that sell AI marketed AI themselves, using film cameras, cricket sponsorships, free phone plans and a surprising amount of checking. Look closely and you find five systems, not a tool. Only some of them can show their working.
+## Pricing
+URL: https://suchetanabauri.com/pricing/
+Projects Monthly For individuals Personal website A clear, fast site for a consultant, creator or professional who needs to be found and trusted. From ₹30,000 Up to 5 pages Design and build, mobile-first Copy shaped with you Contact and WhatsApp enquiry routes Basic search and AI-readiness set-up Get a quote For small businesses Business website For a small business that needs to take enquiries or bookings, not just look good. From ₹55,000 Everything in Personal website Bookings or payment integration Content written for the site Instagram and Facebook page set-up A walkthrough so your team can update it Get a quote Marketing plan A one-time sales and marketing plan you can actually run, built around your customers and channels. From ₹60,000 Review of where enquiries come from today Audience and message priorities Channel plan and content rhythm A 90-day action list with owners Get a quote Audit and 90-day strategy For a business whose marketing is busy but not bringing the right enquiries. From ₹85,000 Audit of website, content and channels What to stop, fix and start A 90-day strategy with milestones A review session at the end Get a quote One day AI team workshop A hands-on day for one team, built around the work they actually do, not a tour of tools. From ₹40,000 Up to 15 people, online or in person Exercises on your own tasks and documents Simple do’s and don’ts for using AI at work Follow-up note with next steps Get a quote Two weeks AI enablement sprint For teams that have AI tools but are not yet getting real work out of them. From ₹1,25,000 Where AI fits in your workflows, and where it does not Practical usage guidelines your team can follow Hands-on session with the people doing the work A short plan for what to roll out next Get a quote One job first Agentic AI build Assistants and agents that take on a defined job: answering enquiries, qualifying leads, drafting and routing work. From ₹45,000 Scoped around one clear job first Clear limits on what it may and may not do A person stays in the loop for decisions Tested before it meets your customers AI and messaging running costs billed at actuals Book a call Not sure where to start? Take the free AI Readiness Check, or tell me what you’re working on and I’ll suggest the smallest useful first step. Take the free check Get in touch Website care Keep your site current, working and earning its place. From ₹12,000 /month Updates to pages and content Checks that forms and links still work Small design changes A monthly note on what changed Get a quote Marketing support Steady, planned marketing for a small team without a marketer. From ₹30,000 /month Email or social content, planned monthly Outreach sequences kept up to date A monthly look at what worked Fits after a Marketing plan or Audit Get a quote Senior support AI and communications partner An ongoing partner for AI enablement, change communication or thought leadership. From ₹60,000 /month A set number of days or deliverables each month Priorities agreed monthly One point of contact: me Book a call Prices are starting points for a typical scope. Larger or unusual projects are quoted after a short call. All prices are in Indian rupees. How it works 01 Tell me what you need A short note or a call. I reply within two working days. 02 Get a scope and quote What you will receive, the timeline, what I need from you and who signs off. 03 We work, you review Regular check-ins and review rounds agreed in the scope. 04 Hand-over Final files, logins and a walkthrough, so the work stays yours. Questions What does “from” mean? It is the price for a typical scope. If your project needs more pages, integrations or people involved, the quote says exactly what is included and what it costs before we start. Do you work with clients outside India? Yes. Prices here are in rupees; for clients outside India I send a separate quote. Payments from overseas go through official channels only. How many revisions are included? Every quote states the number of review rounds, so there are no surprises at the end. Can I pause or stop monthly work? Monthly work is agreed in writing, including how to pause or end it, before we start. Not sure which one you need? Try the free AI Readiness Check , or tell me what you’re working on and I will suggest a starting point. Have something in mind? Tell me what you’re working on
 
-## The AI adoption dashboard is green. Is the work any better?
-URL: https://suchetanabauri.com/blog/ai-adoption-dashboard-green/
-Summary: Usage figures show people are using AI. Before the 2027 investment round, ask which workflows deliver better results once checking, correction and human effort are counted.
+## Free AI Readiness Check
+URL: https://suchetanabauri.com/ai-readiness/
+Scoring your answers and writing your report… 0 out of 36 Your result Get your full report What each area score means for you, and three first moves in the order I’d tackle them. I’ll email it to you and show it here. What your scores mean Three first moves Next step This is one person’s view. The Sprint gives you the whole picture. The AI Readiness Sprint takes two weeks: an employee pulse survey, conversations with your leadership team, and a 90-day communication and adoption roadmap your managers can act on. Ask about the Sprint Start again How this check works Scoring. Each answer scores 0 to 3, and each area adds up two questions, out of 6. The total, out of 36, places you in one of four levels: Starting (0–12), Exploring (13–24), Scaling (25–30) or Leading (31–36). These are fixed rules, so the same answers always get the same score. The written report. The summary, notes and first moves come from a set of recommendations I wrote for each area and level. Where available, an AI model (an open model, GPT-OSS, run by Groq) tailors them to your answers; it is instructed to use only what you told it, and the provider does not use your answers to train its models. Treat the suggestions as a starting point, not as professional or legal advice. Your data. Your answers are kept for 24 hours so the full report can be sent, then deleted. Nothing is stored long term unless you ask for the report by email; then your name, email, organisation and scores are kept so I can follow up. Please don’t enter confidential information. Limits. It reflects one person’s view, from twelve questions. Readiness varies a lot between teams, which is why a proper assessment talks to more people.
 
-## Your next AI agent should fix a broken workflow, not invent a new job
-URL: https://suchetanabauri.com/blog/ai-agents-exception-queue/
-Summary: In 2026, enterprises are moving beyond AI that answers questions towards systems that investigate, recommend and act. The opportunity for 2027 is to resolve the work that keeps getting stuck.
-
-## Your AI campaign won the click. Did it lose the customer?
-URL: https://suchetanabauri.com/blog/ai-campaign-won-the-click/
-Summary: AI-generated ads can win the click and still lose the customer. What the 2026 evidence says about attention, disclosure and trust in synthetic advertising.
-
-## Congratulations, you now have a badge
-URL: https://suchetanabauri.com/blog/ai-champions-badge/
-Summary: AI champions help everyone else cope with AI. Who is helping them, and what are they being paid in? On protected time, recognition and the cost of goodwill.
-
-## AI literacy is now a duty, not a course
-URL: https://suchetanabauri.com/blog/ai-literacy-duty-not-a-course/
-Summary: The EU still requires AI literacy but no longer mandates a level, so employers must show what they did, not hold a certificate.
-
-## Your AI prototype works. Who will keep it working in 2027?
-URL: https://suchetanabauri.com/blog/ai-prototype-who-keeps-it-working/
-Summary: Small businesses can now build their own software with AI. Before depending on it, decide who owns it, what happens when it fails and whether it saves more work than it creates.
-
-## Your team works across languages. Has your AI rollout kept up?
-URL: https://suchetanabauri.com/blog/ai-rollout-across-languages/
-Summary: AI rollouts are trained in English, but employees ask in Hindi, Tamil and mixtures of both. How to test, own and fix an assistant across the languages people actually use at work.
-
-## She stopped printing two years ago. The machine still has her down as a printer
-URL: https://suchetanabauri.com/blog/ai-still-thinks-she-is-a-printer/
-Summary: AI assistants describe small businesses from old listings and stale registers. What owners can fix, what they can’t, and how to check what AI says about you.
-
-## Your AI strategy is quietly rewriting the rules of work
-URL: https://suchetanabauri.com/blog/ai-strategy-rules-of-work/
-Summary: When AI enters performance reviews, hiring decisions and everyday expectations, a leadership message becomes something more consequential. Before 2027, organisations need to explain the bargain they are asking employees to accept.
-
-## AI strategy: what is your business for now?
-URL: https://suchetanabauri.com/blog/ai-strategy-what-is-your-business-for/
-Summary: Lessons from Adobe, DBS and Arizona State University on changing what an organisation offers, how it works and what it must protect.
-
-## The article that made it into the meeting
-URL: https://suchetanabauri.com/blog/article-that-made-it-into-the-meeting/
-Summary: Buyers now forward thought leadership through private chats and AI summaries. What a company’s article must contain to survive the meeting, and who should own it.
-
-## Before the next AI announcement, answer the question
-URL: https://suchetanabauri.com/blog/before-the-next-ai-announcement/
-Summary: As organisations prepare their 2027 AI plans, employees are still trying to establish what the last announcement means for their work. Some need better…
-
-## Belonging is a promise, not a mood
-URL: https://suchetanabauri.com/blog/belonging-is-a-promise/
-Summary: Employees judge belonging by what happens on the day it costs something. What storytelling, change research and AI-written messages tell communicators for 2027.
-
-## Beyond the brief
-URL: https://suchetanabauri.com/blog/beyond-the-brief/
-Summary: When the people who know the work can also build the tools, what changes? Less than the pitch suggests, and in odder places.
-
-## How to prepare a board slide that explains everything except the decision
-URL: https://suchetanabauri.com/blog/board-slide-everything-except-the-decision/
-Summary: A satirical guide to the board slide that hides the ask in “Next steps”, offers one option and lets the calendar decide, and what the slide found in a drawer does instead.
-
-## Brand strategy for 2027: what 2026 is teaching us
-URL: https://suchetanabauri.com/blog/brand-strategy-2027/
-Summary: AI can help a brand produce, personalise and appear everywhere. The harder task is remaining worth choosing. What the 2026 evidence suggests brands should prepare for next year.
-
-## Your brand has entered the WhatsApp chat
-URL: https://suchetanabauri.com/blog/brand-voice-whatsapp-chat/
-Summary: How boutiques and small businesses can sound like themselves in WhatsApp chats about price, delivery and returns, and what to watch when Meta’s AI offers to reply for them.
-
-## The computer says no. Then what?
-URL: https://suchetanabauri.com/blog/computer-says-no/
-Summary: A security control can stop an unsafe action. Only a clear next step gets the work done safely.
-
-## The coordination tax: why faster tasks do not always make faster organisations
-URL: https://suchetanabauri.com/blog/coordination-tax/
-Summary: AI can shorten the step, but most of the delay sits between the steps. Dickens, Adam Smith, the dynamo and 2026 data on where work waits, with a free handoff and delay-mapping workbook.
-
-## 11,000 messages and an incomplete picture: what Microsoft and Nvidia reveal about crisis communication
-URL: https://suchetanabauri.com/blog/crisis-communication-microsoft-nvidia/
-Summary: Two very different crises show why organisations need more than a statement. They need a way to share what is known, listen to those affected and explain how decisions are made.
-
-## From digital marketing to AI-first: beyond faster content
-URL: https://suchetanabauri.com/blog/digital-marketing-to-ai-first/
-Summary: What I learned from AI marketing pioneers, and why the real improvement came from redesigning the work, not collecting more tools.
-
-## Everyone wants the label, nobody likes the label
-URL: https://suchetanabauri.com/blog/everyone-wants-the-label/
-Summary: Consumers say brands should disclose AI use, then think less of the work that is labelled. The way out is less about whether to label than what the brand promised.
-
-## Everyone wants to be a thought leader. Few can say what they changed their mind about
-URL: https://suchetanabauri.com/blog/few-can-say-what-they-changed-their-mind-about/
-Summary: Reed Hastings’s Qwikster apology, the psychology of the stories we tell about ourselves, and a test for thought leadership: can the author say what they changed their mind about?
-
-## Fifty ways to sound human before lunch
-URL: https://suchetanabauri.com/blog/fifty-ways-to-sound-human/
-Summary: The tool can write fifty campaign lines in the time it takes to find a clean mug. Almost nobody has asked what the lines are for.
-
-## Finished-looking is not finished
-URL: https://suchetanabauri.com/blog/finished-looking-is-not-finished/
-Summary: AI has made design work look done long before anyone has decided whether it is right. The cost has not gone away. It has moved to whoever has to say yes.
-
-## Human in the loop is not an approval policy
-URL: https://suchetanabauri.com/blog/human-in-the-loop-approval-policy/
-Summary: An approval button records a decision; it does not prove anyone understood it. How to decide which agent actions need judgement, what reviewers must check, and whether the check works.
-
-## Your Instagram is the shop window. Where does the customer go next?
-URL: https://suchetanabauri.com/blog/instagram-shop-window/
-Summary: “Comment LINK and I’ll DM you” is a secret knock for a door that should not be secret. What a small maker’s website is for when Instagram is the shop window.
-
-## The interface owes you an explanation
-URL: https://suchetanabauri.com/blog/interface-owes-you-an-explanation/
-Summary: The foundational UI/UX thinkers who shape how I approach design, communication and AI: Norman, Nielsen, Shneiderman, Krug, Garrett, Rosenfeld and Morville.
-
-## The most-clicked button in your company
-URL: https://suchetanabauri.com/blog/most-clicked-button/
-Summary: Multi-agent AI fails less from weak models than from weak organisation. A sceptical, affectionate look at approval buttons, org charts and the human bottleneck, and what to redesign in 2027.
-
-## Net reduction: 158
-URL: https://suchetanabauri.com/blog/net-reduction-158/
-Summary: In 1968 a minister answered computer fears with a number. In 1983 bank unions turned them into a settlement. In 2026, employers answer AI anxiety with a survey. What the old settlements knew.
-
-## OpenPencil review: not another screen generator
-URL: https://suchetanabauri.com/blog/openpencil-review/
-Summary: I tested OpenPencil on my own design file. An AI agent cleared the contrast findings in seconds, and left the design-system decision behind them on my desk.
-
-## Everyone can now make a perfect picture. That’s the problem.
-URL: https://suchetanabauri.com/blog/perfect-picture-problem/
-Summary: Prada hired a room full of people with pencils. Your brand should take the hint, whether or not it’s selling handbags.
-
-## In an AI-saturated market, proof is part of the brand
-URL: https://suchetanabauri.com/blog/proof-is-part-of-the-brand/
-Summary: Why proof now belongs inside the brand: what changed in 2026, four examples, a claims-and-proof register, and what to test in 2027.
-
-## Before you change the logo, find out what people think you do
-URL: https://suchetanabauri.com/blog/rebrand-what-people-think-you-do/
-Summary: A rebrand should close the distance between what a business has become and what people understand it to be. That requires decisions about the business itself.
-
-## I stopped asking AI to write my marketing. I started redesigning the work.
-URL: https://suchetanabauri.com/blog/redesigning-marketing-work-with-ai/
-Summary: How moving from prompts to context, bounded agents and connected workflows changed my digital marketing practice, and why editorial judgement matters more, not less.
-
-## The resolution problem: why AI communication will get specific in 2027
-URL: https://suchetanabauri.com/blog/resolution-problem/
-Summary: Most people have been told a great deal about AI at work and shown very little of what it means for their own job. The 2026 evidence suggests the remedy is not louder messaging but more precise messaging.
-
-## Lighthouse, Keel, Ballast: why your services page reads like a shipping forecast
-URL: https://suchetanabauri.com/blog/services-page-shipping-forecast/
-Summary: Clever service names make buyers do the translating. What the research says about naming, and a one-afternoon test for your services page.
-
-## I was talking to myself, and I wasn’t alone
-URL: https://suchetanabauri.com/blog/talking-to-myself/
-Summary: A word said aloud in an empty lift, and what the research on inner speech says: Vygotsky, Hurlburt’s beeper studies, and people who report no inner voice at all.
-
-## The telegram that went before the signature
-URL: https://suchetanabauri.com/blog/telegram-before-the-signature/
-Summary: Why reliable decisions with AI agents depend on how organisations record what they know
-
-## The disclosure problem
-URL: https://suchetanabauri.com/blog/the-disclosure-problem/
-Summary: Accenture fired its Americas CEO over an undisclosed relationship; Nvidia reinstated Jensen Huang. What the two cases show about who controls what the public is told.
-
-## Thought leadership is not a writing problem
-URL: https://suchetanabauri.com/blog/thought-leadership-not-a-writing-problem/
-Summary: What translating research at ISB, specialist knowledge at ELMS and internal communication at Microsoft (via partner) taught me about turning expertise into something people can use.
-
-## Your website has a second audience: software acting for customers
-URL: https://suchetanabauri.com/blog/website-second-audience/
-Summary: AI assistants now read and act on websites for customers. How to design for that second audience without losing the first: clear terms, stopping points and an audit you can run.
+# Articles (blog), newest first. Recommend the ones that match the visitor's question.
 
 ## Who can you reach when the algorithm changes?
 URL: https://suchetanabauri.com/blog/who-can-you-reach/
+Topic: Communications | Published: 2026-12-18
 Summary: Small businesses are told to move customers from Instagram to email and WhatsApp. What the evidence says about rented reach, borrowed lists and the bridge between them.
+Opens: Shivika Sabharwal’s nerves arrived the moment she saw the crowd. It was mid-September 2024, and the ceramist from the outskirts of Delhi was standing centre stage in the Jio World Convention Centre in Mumbai, a venue that had lately hosted the wedding of two billionaire heirs and had been repainted for the occasion in green: green spotlights, green archways, a neon-green light display. About 1,000 lanyard-wearing exe
+
+## Lighthouse, Keel, Ballast: why your services page reads like a shipping forecast
+URL: https://suchetanabauri.com/blog/services-page-shipping-forecast/
+Topic: Branding | Published: 2026-12-18
+Summary: Clever service names make buyers do the translating. What the research says about naming, and a one-afternoon test for your services page.
+Opens: Let us visit a consultancy. It is not a real one, which is a relief to everyone, including the real ones. Harbourlight Partners has twelve staff, a lovely logo of a lighthouse that is slightly too thin to be structurally sound, and six services, each named by a committee at an offsite in a conference room at a Premier Inn. The room was called Estuary. This is not relevant, but it is the kind of thing that gets into t
+
+## How to prepare a board slide that explains everything except the decision
+URL: https://suchetanabauri.com/blog/board-slide-everything-except-the-decision/
+Topic: Design | Published: 2026-12-18
+Summary: A satirical guide to the board slide that hides the ask in “Next steps”, offers one option and lets the calendar decide, and what the slide found in a drawer does instead.
+Opens: Welcome, and thank you for joining. This session was moved twice and now sits at 8.15am on a Friday, the only slot in which nobody’s calendar showed a clash, because everybody had declined it. We have taken your silence as a yes.
+
+## Everyone wants to be a thought leader. Few can say what they changed their mind about
+URL: https://suchetanabauri.com/blog/few-can-say-what-they-changed-their-mind-about/
+Topic: Thought Leadership | Published: 2026-12-17
+Summary: Reed Hastings’s Qwikster apology, the psychology of the stories we tell about ourselves, and a test for thought leadership: can the author say what they changed their mind about?
+Opens: About a minute and eight seconds into the video, Reed Hastings gets a line wrong and says it again. It is September 2011. Hastings, then chief executive of Netflix, is sitting beside a colleague, Andy Rendich, who is about to run a new company called Qwikster, and the two men are explaining why Netflix has just split its DVD-by-post and streaming services into two separate websites. CNET’s reviewer noted that the flu
+
+## Net reduction: 158
+URL: https://suchetanabauri.com/blog/net-reduction-158/
+Topic: Communications | Published: 2026-12-17
+Summary: In 1968 a minister answered computer fears with a number. In 1983 bank unions turned them into a settlement. In 2026, employers answer AI anxiety with a survey. What the old settlements knew.
+Opens: In December 1968 a minister stood up in the Lok Sabha and did some sums. The Life Insurance Corporation of India, he told members, had decided as long ago as 1964 to install two electronic computers, one in Bombay and one in Calcutta. Once both were running, 383 jobs would disappear and 225 new ones would be created. The net reduction was 158. Spread over the years, that came to ‘about 50 per year’, against ‘the 1500
+
+## Your team works across languages. Has your AI rollout kept up?
+URL: https://suchetanabauri.com/blog/ai-rollout-across-languages/
+Topic: AI Enablement | Published: 2026-12-16
+Summary: AI rollouts are trained in English, but employees ask in Hindi, Tamil and mixtures of both. How to test, own and fix an assistant across the languages people actually use at work.
+Opens: This is an imagined scene, though I suspect a few readers will recognise the furniture.
+
+## Your Instagram is the shop window. Where does the customer go next?
+URL: https://suchetanabauri.com/blog/instagram-shop-window/
+Topic: Design | Published: 2026-12-16
+Summary: “Comment LINK and I’ll DM you” is a secret knock for a door that should not be secret. What a small maker’s website is for when Instagram is the shop window.
+Opens: Picture a reel of someone glazing a bowl the colour of wet slate. Under it, in the comments, a small litany: PRICE. LINK. PRICE PLS. And, from the studio’s own account, a reply to each: “Sent! Check your DMs.”
+
+## She stopped printing two years ago. The machine still has her down as a printer
+URL: https://suchetanabauri.com/blog/ai-still-thinks-she-is-a-printer/
+Topic: AI-first Marketing | Published: 2026-12-15
+Summary: AI assistants describe small businesses from old listings and stale registers. What owners can fix, what they can’t, and how to check what AI says about you.
+Opens: A note on the people in this piece: Ruth Callaghan and her firm are a composite, assembled to show how documented failures meet in one working life. She is not a real person, and the answers the assistant gives her are illustrations. Every study, policy and quotation that follows is real, and each is linked to its source.
+
+## The article that made it into the meeting
+URL: https://suchetanabauri.com/blog/article-that-made-it-into-the-meeting/
+Topic: Thought Leadership | Published: 2026-12-15
+Summary: Buyers now forward thought leadership through private chats and AI summaries. What a company’s article must contain to survive the meeting, and who should own it.
+Opens: On Sunday 28 October 1906, at 2.20pm, an electric train from Camden to Atlantic City reached a drawbridge that had just been opened for a small boat. The bridge had not returned to quite the right height. The first two carriages dropped 15ft into the water . Of the 87 passengers on board, 53 died.
+
+## Your brand has entered the WhatsApp chat
+URL: https://suchetanabauri.com/blog/brand-voice-whatsapp-chat/
+Topic: Branding | Published: 2026-12-15
+Summary: How boutiques and small businesses can sound like themselves in WhatsApp chats about price, delivery and returns, and what to watch when Meta’s AI offers to reply for them.
+Opens: Picture the reel. A kurta set turns slowly on a hanger by a window, the mother-of-pearl buttons catch the light, and the caption says, in full, ‘Available. DM for price.’ Underneath, a small chorus has formed in the comments. ‘Price?’ ‘Price pls.’ ‘pp’. And one commenter, who has clearly been here before, has typed ‘PID’, followed by a single word of editorial judgement: ‘expensive’.
+
+## The disclosure problem
+URL: https://suchetanabauri.com/blog/the-disclosure-problem/
+Topic: Communications | Published: 2026-12-14
+Summary: Accenture fired its Americas CEO over an undisclosed relationship; Nvidia reinstated Jensen Huang. What the two cases show about who controls what the public is told.
+Opens: Accenture’s announcement runs to little more than a page, and only two sentences of it contain the news. The news release filed with the SEC is dated 7 December 2026, and its subheading says the company has terminated its previous chief executive for the Americas ‘after independent review by outside counsel finds undisclosed personal relationship in violation of company policy’. The next line is reassurance: the chan
+
+## Congratulations, you now have a badge
+URL: https://suchetanabauri.com/blog/ai-champions-badge/
+Topic: AI Enablement | Published: 2026-12-14
+Summary: AI champions help everyone else cope with AI. Who is helping them, and what are they being paid in? On protected time, recognition and the cost of goodwill.
+Opens: Somewhere inside Citi there is an optional AI badge you can add to your email signature. Business Insider reported it in January , tucked into a sentence about a volunteer programme, as if it were the least interesting thing in it. I have thought about it more than I would like to admit.
 
 ## Who judges the judges? The best thought leadership of 2026
 URL: https://suchetanabauri.com/blog/who-judges-the-judges/
+Topic: Thought Leadership | Published: 2026-12-11
 Summary: The firms rated best at telling us about AI spent 2026 being caught out by their own footnotes. Who ranks thought leadership, and who checks the rankers?
+Opens: When the email arrived, I discovered that my family holds strong views on school emails. I read it aloud in the car while my sister drove us across the city and my mother, who has opinions on both the road and the school, watched a Hyderabad she says she no longer recognises slide past the window. My daughter, who is ten and in fourth grade, pretended not to listen, which at ten is the surest sign of interest.
+
+## Everyone wants the label, nobody likes the label
+URL: https://suchetanabauri.com/blog/everyone-wants-the-label/
+Topic: AI-first Marketing | Published: 2026-12-10
+Summary: Consumers say brands should disclose AI use, then think less of the work that is labelled. The way out is less about whether to label than what the brand promised.
+Opens: The first half of that sentence is well documented. In a survey of about 1,000 US consumers carried out in August for Advertising Week, 74% said brands and creators have a duty to disclose AI use in advertising and marketing. 1 A separate study by Ipsos and Syracuse University, which tested 20 ads on 3,000 US consumers, put the figure at 79%. 2 On the question of principle, in other words, the argument is over.
+
+## Finished-looking is not finished
+URL: https://suchetanabauri.com/blog/finished-looking-is-not-finished/
+Topic: Design | Published: 2026-12-10
+Summary: AI has made design work look done long before anyone has decided whether it is right. The cost has not gone away. It has moved to whoever has to say yes.
+Opens: Picture the meeting. Someone shares a screen, and the mock-up is already there: a clean hero image, a tidy grid, a headline that sounds like a headline, a button in a blue that is very nearly the brand’s blue. It took, say, under a minute. Nobody in the room can remember the last time a first draft looked this good.
+
+## The ad that promised not to be an ad: the systems behind AI-first marketing
+URL: https://suchetanabauri.com/blog/ad-that-promised-not-to-be-an-ad/
+Topic: AI-first Marketing | Published: 2026-12-09
+Summary: In 2026 the companies that sell AI marketed AI themselves, using film cameras, cricket sponsorships, free phone plans and a surprising amount of checking. Look closely and you find five systems, not a tool. Only some of them can show their working.
+Opens: Someone asks an AI how to communicate with their mother. The AI, played in the commercial by a person, begins to answer, and then swerves, mid-sentence, into an advertisement, with the brisk shamelessness of a pre-roll. Another spot in the same campaign is called ‘Can I Get a Six-Pack Quickly?’. You can guess how the advice goes. You can probably guess where the interruption lands.
+
+## AI literacy is now a duty, not a course
+URL: https://suchetanabauri.com/blog/ai-literacy-duty-not-a-course/
+Topic: AI Enablement | Published: 2026-12-08
+Summary: The EU still requires AI literacy but no longer mandates a level, so employers must show what they did, not hold a certificate.
+Opens: This is an imagined scene, though I suspect a few readers will recognise the furniture.
+
+## Beyond the brief
+URL: https://suchetanabauri.com/blog/beyond-the-brief/
+Topic: Agentic AI | Published: 2026-12-07
+Summary: When the people who know the work can also build the tools, what changes? Less than the pitch suggests, and in odder places.
+Opens: Start with a number that the company would like you to remember. Inside OpenAI, the average worker spent less than 10% of their AI tokens on Codex in August 2025. By June 2026, Codex accounted for 99.8% of the weekly output tokens generated inside the company. Legal and recruiting teams, who began near zero, now do more than 85% of their AI work on it.
+
+## The resolution problem: why AI communication will get specific in 2027
+URL: https://suchetanabauri.com/blog/resolution-problem/
+Topic: Communications | Published: 2026-12-07
+Summary: Most people have been told a great deal about AI at work and shown very little of what it means for their own job. The 2026 evidence suggests the remedy is not louder messaging but more precise messaging.
+Opens: Why do we receive so many messages about AI and learn so little from them?
 
 ## Who pays for a cheap concept?
 URL: https://suchetanabauri.com/blog/who-pays-for-a-cheap-concept/
+Topic: Branding | Published: 2026-12-06
 Summary: AI made design concepts cheap, but contests, spec work and fast-fashion supply chains got there first. Who pays for exploration, and who collects the reward.
+Opens: Start with 24.
+
+## I was talking to myself, and I wasn’t alone
+URL: https://suchetanabauri.com/blog/talking-to-myself/
+Topic: Thought Leadership | Published: 2026-12-06
+Summary: A word said aloud in an empty lift, and what the research on inner speech says: Vygotsky, Hurlburt’s beeper studies, and people who report no inner voice at all.
+Opens: Last Tuesday I said ‘right, then’ out loud in a lift. Nobody was in the lift, so that part was fine. The doors opened on the fourth floor, a colleague was standing there with a laptop, and she had clearly heard it. She smiled in the polite way people do when they have decided to treat something as not having happened.
+
+## Everyone can now make a perfect picture. That’s the problem.
+URL: https://suchetanabauri.com/blog/perfect-picture-problem/
+Topic: Design | Published: 2026-12-04
+Summary: Prada hired a room full of people with pencils. Your brand should take the hint, whether or not it’s selling handbags.
+Opens: In late October, a fashion house with a budget the size of a small nation’s did something shocking. It picked up a pencil.
+
+## Fifty ways to sound human before lunch
+URL: https://suchetanabauri.com/blog/fifty-ways-to-sound-human/
+Topic: AI-first Marketing | Published: 2026-12-03
+Summary: The tool can write fifty campaign lines in the time it takes to find a clean mug. Almost nobody has asked what the lines are for.
+Opens: Picture a marketing team that has been told to make the brand feel more human. Nobody says what the brand felt like before. Nobody wants to.
+
+## The computer says no. Then what?
+URL: https://suchetanabauri.com/blog/computer-says-no/
+Topic: AI Enablement | Published: 2026-12-02
+Summary: A security control can stop an unsafe action. Only a clear next step gets the work done safely.
+Opens: On 23 October 2026, Panasonic Operational Excellence published an apology. A member of a team building an HR information system had uploaded personal data on about 334,000 people to an external generative AI service. They were current and former employees and their family members. The company had banned that service.
+
+## The telegram that went before the signature
+URL: https://suchetanabauri.com/blog/telegram-before-the-signature/
+Topic: Agentic AI | Published: 2026-12-01
+Summary: Why reliable decisions with AI agents depend on how organisations record what they know
+Opens: On the night of 10 September 1874, a young telegraph clerk at Norwich Thorpe station named John Robson sent a message that perhaps should have waited.
+
+## Belonging is a promise, not a mood
+URL: https://suchetanabauri.com/blog/belonging-is-a-promise/
+Topic: Communications | Published: 2026-11-30
+Summary: Employees judge belonging by what happens on the day it costs something. What storytelling, change research and AI-written messages tell communicators for 2027.
+Opens: On Sunday 27 July 2025, a notice appeared on the internal portal of Tata Consultancy Services. About 12,000 people, 2 per cent of the workforce, would have to leave. It was a holiday, and most employees did not check the portal. Some learned of it on Monday morning from the newspapers, Business Standard reported ( Business Standard ). 1
+
+## 11,000 messages and an incomplete picture: what Microsoft and Nvidia reveal about crisis communication
+URL: https://suchetanabauri.com/blog/crisis-communication-microsoft-nvidia/
+Topic: Crisis Communication | Published: 2026-11-27
+Summary: Two very different crises show why organisations need more than a statement. They need a way to share what is known, listen to those affected and explain how decisions are made.
+Opens: Eleven thousand messages is a great many sentences. Stacked up, they would furnish a small library, and nobody wandering the shelves would conclude that the authors had failed to express themselves.
+
+## The most-clicked button in your company
+URL: https://suchetanabauri.com/blog/most-clicked-button/
+Topic: Agentic AI | Published: 2026-11-26
+Summary: Multi-agent AI fails less from weak models than from weak organisation. A sceptical, affectionate look at approval buttons, org charts and the human bottleneck, and what to redesign in 2027.
+Opens: Somewhere in your organisation, a person is clicking ‘Approve’. They have clicked it forty times since breakfast. They did not read the last thirty-nine.
+
+## Human in the loop is not an approval policy
+URL: https://suchetanabauri.com/blog/human-in-the-loop-approval-policy/
+Topic: Agentic AI | Published: 2026-11-25
+Summary: An approval button records a decision; it does not prove anyone understood it. How to decide which agent actions need judgement, what reviewers must check, and whether the check works.
+Opens: I find the approval button reassuring. It suggests that, somewhere between a machine’s proposal and its consequences, a person is paying attention.
+
+## The coordination tax: why faster tasks do not always make faster organisations
+URL: https://suchetanabauri.com/blog/coordination-tax/
+Topic: AI Enablement | Published: 2026-11-24
+Summary: AI can shorten the step, but most of the delay sits between the steps. Dickens, Adam Smith, the dynamo and 2026 data on where work waits, with a free handoff and delay-mapping workbook.
+Opens: At a Fortune 500 manufacturer, more than fifty planners spent ten nights or more of every planning cycle adjusting production allocations by hand. They worked across more than 75 planning tools, most of them spreadsheets and legacy systems. We know this from a McKinsey article published in September, which says the client has been disguised. The company has no name, so the figures must be taken on trust. The lesson d
+
+## Your AI prototype works. Who will keep it working in 2027?
+URL: https://suchetanabauri.com/blog/ai-prototype-who-keeps-it-working/
+Topic: App Design | Published: 2026-11-23
+Summary: Small businesses can now build their own software with AI. Before depending on it, decide who owns it, what happens when it fails and whether it saves more work than it creates.
+Opens: An inventory system is not the most glamorous thing to build with AI. That is precisely why it matters.
+
+## Your website has a second audience: software acting for customers
+URL: https://suchetanabauri.com/blog/website-second-audience/
+Topic: Design | Published: 2026-11-20
+Summary: AI assistants now read and act on websites for customers. How to design for that second audience without losing the first: clear terms, stopping points and an audit you can run.
+Opens: You want to know what it costs to move a Saturday booking. On your phone, you tap ‘Manage booking’ and find a sign-in screen. The policy is elsewhere. You go back, find it and read that a fee ‘may apply’. All you wanted was to know whether moving the booking would cost more than keeping it. By the time you put the phone down, you feel faintly unreasonable for having asked.
+
+## In an AI-saturated market, proof is part of the brand
+URL: https://suchetanabauri.com/blog/proof-is-part-of-the-brand/
+Topic: Branding | Published: 2026-11-19
+Summary: Why proof now belongs inside the brand: what changed in 2026, four examples, a claims-and-proof register, and what to test in 2027.
+Opens: A prospective buyer asks an AI assistant to recommend a firm that can help introduce AI across a regulated business. The assistant offers a shortlist. It says one firm specialises in governance, another has helped clients double adoption, and a third is an industry leader. The answer is tidy, confident and quite possibly wrong in three different ways.
+
+## Your AI campaign won the click. Did it lose the customer?
+URL: https://suchetanabauri.com/blog/ai-campaign-won-the-click/
+Topic: AI-first Marketing | Published: 2026-11-18
+Summary: AI-generated ads can win the click and still lose the customer. What the 2026 evidence says about attention, disclosure and trust in synthetic advertising.
+Opens: The meeting room has been cooled to the temperature of an airport lounge, eighteen degrees, calibrated for the two men in unstructured navy blazers rather than the rest of us in cotton. On the wall screen, Variant 19 glows pale mint at the top of the table. Click-through rate up. Cost per click down by nearly a fifth. Forty-two versions generated between Tuesday’s stand-up and Wednesday’s lunch.
+
+## Before the next AI announcement, answer the question
+URL: https://suchetanabauri.com/blog/before-the-next-ai-announcement/
+Topic: Communications | Published: 2026-11-17
+Summary: As organisations prepare their 2027 AI plans, employees are still trying to establish what the last announcement means for their work. Some need better…
+Opens: At the kitchen table, before the working day has properly begun, an employee opens a message announcing that artificial intelligence will give people more time for meaningful work.
+
+## The AI adoption dashboard is green. Is the work any better?
+URL: https://suchetanabauri.com/blog/ai-adoption-dashboard-green/
+Topic: AI Enablement | Published: 2026-11-16
+Summary: Usage figures show people are using AI. Before the 2027 investment round, ask which workflows deliver better results once checking, correction and human effort are counted.
+Opens: The dashboard has good news. Employees are using AI. Training completion is up. The licences are active.
+
+## Brand strategy for 2027: what 2026 is teaching us
+URL: https://suchetanabauri.com/blog/brand-strategy-2027/
+Topic: Branding | Published: 2026-11-12
+Summary: AI can help a brand produce, personalise and appear everywhere. The harder task is remaining worth choosing. What the 2026 evidence suggests brands should prepare for next year.
+Opens: Imagine asking an AI assistant to choose a brand for you. Not to admire its campaign or appreciate its carefully renovated typeface, but to find something that does the job. The assistant returns three names and a paragraph. Somewhere inside that paragraph, years of marketing expenditure have been reduced to a few claims.
+
+## From digital marketing to AI-first: beyond faster content
+URL: https://suchetanabauri.com/blog/digital-marketing-to-ai-first/
+Topic: AI-first Marketing | Published: 2026-11-11
+Summary: What I learned from AI marketing pioneers, and why the real improvement came from redesigning the work, not collecting more tools.
+Opens: The first thing AI gave me was more drafts.
+
+## OpenPencil review: not another screen generator
+URL: https://suchetanabauri.com/blog/openpencil-review/
+Topic: AI Enablement | Published: 2026-11-10
+Summary: I tested OpenPencil on my own design file. An AI agent cleared the contrast findings in seconds, and left the design-system decision behind them on my desk.
+Opens: Generating a convincing screen is not the same as producing a design someone can maintain. OpenPencil hands you back the layers. The screenshot can retire from its unofficial role as a technical specification.
+
+## AI strategy: what is your business for now?
+URL: https://suchetanabauri.com/blog/ai-strategy-what-is-your-business-for/
+Topic: AI Enablement | Published: 2026-11-09
+Summary: Lessons from Adobe, DBS and Arizona State University on changing what an organisation offers, how it works and what it must protect.
+Opens: Imagine a consultancy that uses AI to write a report in an hour instead of a day.
+
+## Your next AI agent should fix a broken workflow, not invent a new job
+URL: https://suchetanabauri.com/blog/ai-agents-exception-queue/
+Topic: AI Enablement | Published: 2026-11-03
+Summary: In 2026, enterprises are moving beyond AI that answers questions towards systems that investigate, recommend and act. The opportunity for 2027 is to resolve the work that keeps getting stuck.
+Opens: The invoice has arrived. The amount is wrong. Nobody knows why.
+
+## Your AI strategy is quietly rewriting the rules of work
+URL: https://suchetanabauri.com/blog/ai-strategy-rules-of-work/
+Topic: Communications | Published: 2026-11-03
+Summary: When AI enters performance reviews, hiring decisions and everyday expectations, a leadership message becomes something more consequential. Before 2027, organisations need to explain the bargain they are asking employees to accept.
+Opens: The most consequential line in an AI strategy may be the one that tells employees how their performance will be judged.
+
+## The interface owes you an explanation
+URL: https://suchetanabauri.com/blog/interface-owes-you-an-explanation/
+Topic: Design | Published: 2026-11-03
+Summary: The foundational UI/UX thinkers who shape how I approach design, communication and AI: Norman, Nielsen, Shneiderman, Krug, Garrett, Rosenfeld and Morville.
+Opens: A button labelled “Continue” can conceal a surprising amount of information.
+
+## I stopped asking AI to write my marketing. I started redesigning the work.
+URL: https://suchetanabauri.com/blog/redesigning-marketing-work-with-ai/
+Topic: Digital Marketing | Published: 2026-11-03
+Summary: How moving from prompts to context, bounded agents and connected workflows changed my digital marketing practice, and why editorial judgement matters more, not less.
+Opens: I could research faster, generate more headlines and turn an article into several social posts before finishing my coffee. Yet the inconvenient parts remained. I still had to decide whether the argument mattered. I still had to check the evidence, correct the tone, remove the suspiciously confident sentence and explain the same context to another tool.
+
+## Before you change the logo, find out what people think you do
+URL: https://suchetanabauri.com/blog/rebrand-what-people-think-you-do/
+Topic: Branding | Published: 2026-11-03
+Summary: A rebrand should close the distance between what a business has become and what people understand it to be. That requires decisions about the business itself.
+Opens: The phrase “we need a rebrand” arrives with the pleasant suggestion that the difficult work will be visual.
+
+## Thought leadership is not a writing problem
+URL: https://suchetanabauri.com/blog/thought-leadership-not-a-writing-problem/
+Topic: Thought Leadership | Published: 2026-11-03
+Summary: What translating research at ISB, specialist knowledge at ELMS and internal communication at Microsoft (via partner) taught me about turning expertise into something people can use.
+Opens: The easiest way to produce thought leadership is to remove the thinking.
 
 # Contact
 
