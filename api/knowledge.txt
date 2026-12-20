@@ -119,6 +119,12 @@ Scoring your answers and writing your report… 0 out of 36 Your result Get your
 
 # Articles (blog), newest first. Recommend the ones that match the visitor's question.
 
+## Even the AI bosses are asking for a slowdown. Perhaps the rest of us could try it too
+URL: https://suchetanabauri.com/blog/ai-slowdown-rest-of-us/
+Topic: Thought Leadership | Published: 2026-12-20
+Summary: AI lab chiefs spent 2026 calling for a slower pace, while AI made office work faster and busier. What deep work, digital minimalism and slow productivity offer instead.
+Opens: Elon Musk is not a man who normally struggles to find a villain. Give him a microphone and a rival and the sentences tend to arrange themselves. So there is something faintly disorienting about the All-In podcast episode released on 15 September, three days after Dario Amodei, the chief executive of Anthropic, published an essay arguing that the industry must slow down. Musk, whose own AI business competes with both 
+
 ## Who can you reach when the algorithm changes?
 URL: https://suchetanabauri.com/blog/who-can-you-reach/
 Topic: Communications | Published: 2026-12-18
