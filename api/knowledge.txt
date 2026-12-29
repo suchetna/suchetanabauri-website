@@ -119,6 +119,12 @@ Scoring your answers and writing your report… 0 out of 36 Your result Get your
 
 # Articles (blog), newest first. Recommend the ones that match the visitor's question.
 
+## Who gets to count the slop?
+URL: https://suchetanabauri.com/blog/who-gets-to-count-the-slop/
+Topic: Thought Leadership | Published: 2026-12-29
+Summary: How much of the web is AI slop, and can we tell? What the Pew, Graphite and Ahrefs numbers really count, where the 90% figure came from, and who gets to look.
+Opens: “Those who can make you believe absurdities can make you commit atrocities.” Voltaire said that. At least, I sat down to write this believing Voltaire said it, which is not quite the same thing, and I am no longer sure. (Telling those two things apart is supposedly my job.) We will come back to him.
+
 ## Even the AI bosses are asking for a slowdown. Perhaps the rest of us could try it too
 URL: https://suchetanabauri.com/blog/ai-slowdown-rest-of-us/
 Topic: Thought Leadership | Published: 2026-12-20
