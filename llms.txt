@@ -19,6 +19,7 @@ Contact: hello@suchetanabauri.com or the contact form at https://suchetanabauri.
 
 ## Writing
 - [Who gets to count the slop?](https://suchetanabauri.com/blog/who-gets-to-count-the-slop/): How much of the web is AI slop, and can we tell? What the Pew, Graphite and Ahrefs numbers really count, where the 90% figure came from, and who gets to look.
+- [There was a customer waiting](https://suchetanabauri.com/blog/there-was-a-customer-waiting/): Before buying another AI tool for 2027, look past the green adoption dashboard to the people using the tools you already have, and those who were never handed one.
 - [Even the AI bosses are asking for a slowdown. Perhaps the rest of us could try it too](https://suchetanabauri.com/blog/ai-slowdown-rest-of-us/): AI lab chiefs spent 2026 calling for a slower pace, while AI made office work faster and busier. What deep work, digital minimalism and slow productivity offer instead.
 - [Who can you reach when the algorithm changes?](https://suchetanabauri.com/blog/who-can-you-reach/): Small businesses are told to move customers from Instagram to email and WhatsApp. What the evidence says about rented reach, borrowed lists and the bridge between them.
 - [Lighthouse, Keel, Ballast: why your services page reads like a shipping forecast](https://suchetanabauri.com/blog/services-page-shipping-forecast/): Clever service names make buyers do the translating. What the research says about naming, and a one-afternoon test for your services page.

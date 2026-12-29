@@ -125,6 +125,12 @@ Topic: Thought Leadership | Published: 2026-12-29
 Summary: How much of the web is AI slop, and can we tell? What the Pew, Graphite and Ahrefs numbers really count, where the 90% figure came from, and who gets to look.
 Opens: “The oppressor would not be so strong if he did not have accomplices among the oppressed.” Simone de Beauvoir said that. At least, I sat down to write this believing she said it, and meant by it roughly what it sounds like. I am no longer sure that is quite what happened. (Checking such things is supposedly my job.) We will come back to her.
 
+## There was a customer waiting
+URL: https://suchetanabauri.com/blog/there-was-a-customer-waiting/
+Topic: AI Enablement | Published: 2026-12-29
+Summary: Before buying another AI tool for 2027, look past the green adoption dashboard to the people using the tools you already have, and those who were never handed one.
+Opens: It is the last week of December, and the money for next year is being arranged. In offices, on video calls and in spreadsheets with tabs named “FINAL v3”, AI has its own line. In a US survey by Wharton and GBK Collective, 87% of managers and more senior staff expected AI budgets to rise over the next 12 months. 1
+
 ## Even the AI bosses are asking for a slowdown. Perhaps the rest of us could try it too
 URL: https://suchetanabauri.com/blog/ai-slowdown-rest-of-us/
 Topic: Thought Leadership | Published: 2026-12-20
