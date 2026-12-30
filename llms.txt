@@ -18,6 +18,7 @@ Contact: hello@suchetanabauri.com or the contact form at https://suchetanabauri.
 - [Thought Leadership](https://suchetanabauri.com/services/thought-leadership/): Turning leaders’ expertise into articles and posts people want to read: editorial strategy, interviews, ghostwriting, opinion pieces, LinkedIn posts and newsletters.
 
 ## Writing
+- [The year-end message everyone received and nobody read](https://suchetanabauri.com/blog/year-end-message-nobody-read/): Delivered is not opened, opened is not read, read is not remembered. What the research says about year-end leadership messages, and what to do before pressing send.
 - [Who gets to count the slop?](https://suchetanabauri.com/blog/who-gets-to-count-the-slop/): How much of the web is AI slop, and can we tell? What the Pew, Graphite and Ahrefs numbers really count, where the 90% figure came from, and who gets to look.
 - [There was a customer waiting](https://suchetanabauri.com/blog/there-was-a-customer-waiting/): Before buying another AI tool for 2027, look past the green adoption dashboard to the people using the tools you already have, and those who were never handed one.
 - [Even the AI bosses are asking for a slowdown. Perhaps the rest of us could try it too](https://suchetanabauri.com/blog/ai-slowdown-rest-of-us/): AI lab chiefs spent 2026 calling for a slower pace, while AI made office work faster and busier. What deep work, digital minimalism and slow productivity offer instead.

@@ -6,7 +6,17 @@
   <atom:link href="https://suchetanabauri.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Writing on AI enablement, communication and design by Suchetana Bauri.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +0530</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0530</lastBuildDate>
+  <item>
+    <title>The year-end message everyone received and nobody read</title>
+    <link>https://suchetanabauri.com/blog/year-end-message-nobody-read/</link>
+    <guid isPermaLink="true">https://suchetanabauri.com/blog/year-end-message-nobody-read/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0530</pubDate>
+    <dc:creator>Suchetana Bauri</dc:creator>
+    <category>Communications</category>
+    <description>Delivered is not opened, opened is not read, read is not remembered. What the research says about year-end leadership messages, and what to do before pressing send.</description>
+    <enclosure url="https://suchetanabauri.com/assets/img/blog-year-end-message.webp" type="image/webp" length="0"/>
+  </item>
   <item>
     <title>Who gets to count the slop?</title>
     <link>https://suchetanabauri.com/blog/who-gets-to-count-the-slop/</link>
