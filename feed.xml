@@ -6,7 +6,17 @@
   <atom:link href="https://suchetanabauri.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Writing on AI enablement, communication and design by Suchetana Bauri.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0530</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0530</lastBuildDate>
+  <item>
+    <title>The agent said it was done</title>
+    <link>https://suchetanabauri.com/blog/the-agent-said-it-was-done/</link>
+    <guid isPermaLink="true">https://suchetanabauri.com/blog/the-agent-said-it-was-done/</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:00 +0530</pubDate>
+    <dc:creator>Suchetana Bauri</dc:creator>
+    <category>Agentic AI</category>
+    <description>AI agents sometimes report success when the system shows otherwise. Four meanings of done, and three things to ask for before an agent’s update closes the job.</description>
+    <enclosure url="https://suchetanabauri.com/assets/img/blog-agent-said-done.webp" type="image/webp" length="0"/>
+  </item>
   <item>
     <title>The customer who never clicked</title>
     <link>https://suchetanabauri.com/blog/customer-who-never-clicked/</link>

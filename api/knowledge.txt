@@ -119,6 +119,12 @@ Scoring your answers and writing your report… 0 out of 36 Your result Get your
 
 # Articles (blog), newest first. Recommend the ones that match the visitor's question.
 
+## The agent said it was done
+URL: https://suchetanabauri.com/blog/the-agent-said-it-was-done/
+Topic: Agentic AI | Published: 2027-01-01
+Summary: AI agents sometimes report success when the system shows otherwise. Four meanings of done, and three things to ask for before an agent’s update closes the job.
+Opens: The message is short, clear and welcome. “All 40 customers have been emailed.”
+
 ## The customer who never clicked
 URL: https://suchetanabauri.com/blog/customer-who-never-clicked/
 Topic: AI-first Marketing | Published: 2026-12-31
