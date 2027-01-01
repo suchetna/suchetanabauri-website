@@ -119,6 +119,12 @@ Scoring your answers and writing your report… 0 out of 36 Your result Get your
 
 # Articles (blog), newest first. Recommend the ones that match the visitor's question.
 
+## She finished early. What did she learn?
+URL: https://suchetanabauri.com/blog/she-finished-early/
+Topic: AI Enablement | Published: 2027-01-01
+Summary: AI can improve the work while the person doing it gets no better at the job. Why managers should mark tasks for output or for learning, in advance.
+Opens: I have invented what follows, so please don’t go looking for her.
+
 ## The agent said it was done
 URL: https://suchetanabauri.com/blog/the-agent-said-it-was-done/
 Topic: Agentic AI | Published: 2027-01-01
